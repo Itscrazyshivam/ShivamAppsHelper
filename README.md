@@ -24,7 +24,7 @@ dependencyResolutionManagement {
 }
 ```
 
-Add the library dependency to your app module:
+After creating and pushing the Git tag `1.0.0` on this repository, add the library dependency to your app module:
 
 ```groovy
 dependencies {
