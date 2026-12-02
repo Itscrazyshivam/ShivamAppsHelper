@@ -19,3 +19,7 @@ android {
         targetCompatibility JavaVersion.VERSION_11
     }
 }
+
+dependencies {
+    api 'androidx.annotation:annotation:1.9.1'
+}
